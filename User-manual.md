@@ -1,0 +1,1 @@
+Welcome to the user manual where you can find how to properly use an app interface and all of its functionalities.
