@@ -64,7 +64,7 @@ Redo your last undone action.
 
 Exports LUT file according to changes you have made to currently opened image. LUT file is saved into the main application directory. For detailed LUT file format description read below. This button is disabled when no image is opened.
 
-> **Apply LUT file
+> **Apply LUT file**
 
 Applies choosen LUT file to the image. For detailed LUT file format description read below. This button is disabled when no image is opened.
 
