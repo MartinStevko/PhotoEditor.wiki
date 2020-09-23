@@ -6,23 +6,17 @@ You have 2 options to open new image:
 * select File -> Open new,
 * bouble click on the canvas.
 
-This will open a dialog window for you, where you can select and open exactly one image.
-
-If you have image already opened opening a dialog window will be preceded by a warning message if you are sure.
+This will open a dialog window. If you have image already opened opening a dialog window will be preceded by a warning message if you are sure.
 
 ## Application layout
-
-On the navigation bar you can see application menu described below.
 
 Under the image are color filter buttons. Each button applies a filter on image:
 * first button is "no filter" for removing applied filters,
 * second button applies red filter, which means only red color is shown while green and blue are set to zero,
-* third applies green filter with the same meaning,
-* fourth applies blue filter with the same meaning again.
+* third applies green filter, which means only green color is shown while red and blue are set to zero,
+* fourth applies blue filter, which means only blue color is shown while red and green are set to zero.
 
-On the right side there are image enhancers. You can set saturation, brightness and clarity by track bar or directly by setting new value to the field next to track bar (those controls are synchronized). 
-
-The other image enhancer is a tool for color swapping. Under the "Change color" header you can select two colors and click to "Change" which will change its values in RGB format for each pixel in the image.
+On the right side there are image enhancers. You can set saturation, brightness and clarity by track bar or directly by setting new value. Under the "Change color" header you can select two colors and click to "Change" which will change its values in RGB format for each pixel in the image.
 
 Application also provides some buttons to enhance image:
 * invert color - sets each pixel to its opposite, which means setting it to `(255-R), (255-G), (255-B)` value,
