@@ -82,7 +82,13 @@ LUT files also known as CUBE files with suffix `.CUBE` are some kind of color ma
 
 ### Format in application
 
-First row contains keyword `TITLE`, space and LUT file title without spaces. Second row contains keyword `LUT_3D_SIZE`, space and size of the cube. Third row is empty. Forth and every other row contains exactly one new color in RGB format with spaces as delimeters.
+First row contains keyword `TITLE`, space and LUT file title without spaces. 
+
+Second row contains keyword `LUT_3D_SIZE`, space and size of the cube. 
+
+Third row is empty. 
+
+Forth and every other of `LUT_3D_SIZE^3` rows contains exactly one new color in RGB format with spaces as delimeters.
 
 ### Example
 
@@ -105,5 +111,3 @@ LUT_3D_SIZE 2
 * minimal display width: 1600px
 * minimal display height: 560px
 * optimal display resolution: 16:9
-
-On each other row there is one of newly defined color values in RGB format. Colors are sorted according to old colors which maps to them, where primary is blue value, secondary is green value and thirdly is red value.
