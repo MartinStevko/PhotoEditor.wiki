@@ -46,7 +46,7 @@ Static class responsible for LUT file handling - export, apply and list known LU
 2. Main form event is raised.
 3. If action does not change image or changes image to the previous state, action is performed directly in the responsible method.
 4. Otherwise particular image task is created.
-4.1. Image task is added to the task control.
-4.2. When all previous tasks were executed, application creates new restore point and task processing starts by calling responsible engine function. 
-4.3. When task is completed, task control forces image set redraw in the main form.
-4.4. New output is shown to user.
+4. 1. Image task is added to the task control.
+4. 2. When all previous tasks were executed, application creates new restore point and task processing starts by calling responsible engine function. 
+4. 3. When task is completed, task control forces image set redraw in the main form.
+4. 4. New output is shown to user.
